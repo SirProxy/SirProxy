@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Vamos construir algo incrível juntos? joao@tavares.dev.br">
+  <title>Vamos construir algo incrível juntos? — joao@tavares.dev.br</title>
+  <style>
+    .node{animation:pulse 4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    .net{animation:drift 18s ease-in-out infinite alternate}
+    @keyframes drift{to{transform:translate(-12px,6px)}}
+    .under{transform-box:fill-box;transform-origin:left center;animation:under 5s cubic-bezier(.22,1,.36,1) infinite}
+    @keyframes under{0%{transform:scaleX(0)}35%,75%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <radialGradient id="vg" cx=".5" cy=".5" r=".55">
+      <stop offset="0" stop-color="#000" stop-opacity="1"/>
+      <stop offset=".55" stop-color="#000" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cglow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="260" fill="#0a0b0e"/>
+  <g class="net" stroke="#8b9099" stroke-width=".8">
+    <line x1="211.3" y1="171.7" x2="270.6" y2="194.4" stroke-opacity="0.120"/>
+    <line x1="211.3" y1="171.7" x2="164.9" y2="224.1" stroke-opacity="0.110"/>
+    <line x1="211.3" y1="171.7" x2="162.1" y2="124.8" stroke-opacity="0.113"/>
+    <line x1="756.6" y1="125.4" x2="699.0" y2="35.2" stroke-opacity="0.052"/>
+    <line x1="756.6" y1="125.4" x2="693.7" y2="180.5" stroke-opacity="0.089"/>
+    <line x1="270.6" y1="194.4" x2="164.9" y2="224.1" stroke-opacity="0.047"/>
+    <line x1="270.6" y1="194.4" x2="162.1" y2="124.8" stroke-opacity="0.017"/>
+    <line x1="957.1" y1="132.7" x2="940.8" y2="71.1" stroke-opacity="0.120"/>
+    <line x1="957.1" y1="132.7" x2="1035.0" y2="155.5" stroke-opacity="0.092"/>
+    <line x1="957.1" y1="132.7" x2="1024.4" y2="71.7" stroke-opacity="0.077"/>
+    <line x1="957.1" y1="132.7" x2="895.6" y2="187.8" stroke-opacity="0.090"/>
+    <line x1="605.9" y1="71.9" x2="699.0" y2="35.2" stroke-opacity="0.063"/>
+    <line x1="605.9" y1="71.9" x2="545.6" y2="141.4" stroke-opacity="0.075"/>
+    <line x1="605.9" y1="71.9" x2="693.7" y2="180.5" stroke-opacity="0.001"/>
+    <line x1="605.9" y1="71.9" x2="495.1" y2="100.3" stroke-opacity="0.040"/>
+    <line x1="605.9" y1="71.9" x2="595.4" y2="128.1" stroke-opacity="0.130"/>
+    <line x1="23.7" y1="101.6" x2="51.1" y2="40.5" stroke-opacity="0.115"/>
+    <line x1="699.0" y1="35.2" x2="595.4" y2="128.1" stroke-opacity="0.001"/>
+    <line x1="940.8" y1="71.1" x2="1035.0" y2="155.5" stroke-opacity="0.021"/>
+    <line x1="940.8" y1="71.1" x2="1024.4" y2="71.7" stroke-opacity="0.089"/>
+    <line x1="940.8" y1="71.1" x2="895.6" y2="187.8" stroke-opacity="0.023"/>
+    <line x1="289.9" y1="29.3" x2="236.8" y2="28.2" stroke-opacity="0.137"/>
+    <line x1="1177.2" y1="182.5" x2="1124.3" y2="101.1" stroke-opacity="0.067"/>
+    <line x1="1177.2" y1="182.5" x2="1090.9" y2="215.3" stroke-opacity="0.075"/>
+    <line x1="1177.2" y1="182.5" x2="1174.0" y2="105.1" stroke-opacity="0.098"/>
+    <line x1="1035.0" y1="155.5" x2="1124.3" y2="101.1" stroke-opacity="0.056"/>
+    <line x1="1035.0" y1="155.5" x2="1024.4" y2="71.7" stroke-opacity="0.087"/>
+    <line x1="1035.0" y1="155.5" x2="1090.9" y2="215.3" stroke-opacity="0.091"/>
+    <line x1="1124.3" y1="101.1" x2="1024.4" y2="71.7" stroke-opacity="0.056"/>
+    <line x1="1124.3" y1="101.1" x2="1090.9" y2="215.3" stroke-opacity="0.033"/>
+    <line x1="1124.3" y1="101.1" x2="1174.0" y2="105.1" stroke-opacity="0.142"/>
+    <line x1="164.9" y1="224.1" x2="162.1" y2="124.8" stroke-opacity="0.064"/>
+    <line x1="545.6" y1="141.4" x2="417.8" y2="126.6" stroke-opacity="0.018"/>
+    <line x1="545.6" y1="141.4" x2="495.1" y2="100.3" stroke-opacity="0.118"/>
+    <line x1="545.6" y1="141.4" x2="595.4" y2="128.1" stroke-opacity="0.139"/>
+    <line x1="417.8" y1="126.6" x2="495.1" y2="100.3" stroke-opacity="0.092"/>
+    <line x1="236.8" y1="28.2" x2="162.1" y2="124.8" stroke-opacity="0.028"/>
+    <line x1="895.6" y1="187.8" x2="853.0" y2="238.4" stroke-opacity="0.116"/>
+    <line x1="693.7" y1="180.5" x2="595.4" y2="128.1" stroke-opacity="0.045"/>
+    <line x1="162.1" y1="124.8" x2="51.1" y2="40.5" stroke-opacity="0.001"/>
+    <line x1="1090.9" y1="215.3" x2="1174.0" y2="105.1" stroke-opacity="0.003"/>
+    <line x1="495.1" y1="100.3" x2="595.4" y2="128.1" stroke-opacity="0.057"/>
+    <circle class="node" style="animation-delay:0.00s" cx="211.3" cy="171.7" r="2.4" fill="#5eead4"/>
+    <circle cx="756.6" cy="125.4" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="270.6" cy="194.4" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="957.1" cy="132.7" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="605.9" cy="71.9" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle class="node" style="animation-delay:1.85s" cx="23.7" cy="101.6" r="2.4" fill="#5eead4"/>
+    <circle cx="699.0" cy="35.2" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="940.8" cy="71.1" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="289.9" cy="29.3" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="1177.2" cy="182.5" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle class="node" style="animation-delay:3.70s" cx="1035.0" cy="155.5" r="2.4" fill="#5eead4"/>
+    <circle cx="1124.3" cy="101.1" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="164.9" cy="224.1" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="545.6" cy="141.4" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="417.8" cy="126.6" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle class="node" style="animation-delay:1.55s" cx="236.8" cy="28.2" r="2.4" fill="#5eead4"/>
+    <circle cx="1024.4" cy="71.7" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="895.6" cy="187.8" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="693.7" cy="180.5" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="162.1" cy="124.8" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle class="node" style="animation-delay:3.40s" cx="1090.9" cy="215.3" r="2.4" fill="#5eead4"/>
+    <circle cx="495.1" cy="100.3" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="1174.0" cy="105.1" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="51.1" cy="40.5" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle cx="853.0" cy="238.4" r="1.7" fill="#8b9099" fill-opacity=".45"/>
+    <circle class="node" style="animation-delay:1.25s" cx="595.4" cy="128.1" r="2.4" fill="#5eead4"/>
+  </g>
+  <ellipse cx="600.0" cy="130.0" rx="430" ry="110" fill="#0a0b0e" fill-opacity=".88"/>
+  <rect width="1200" height="260" fill="url(#cglow)"/>
+  <text x="600.0" y="68" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" fill="#5eead4">— contato —</text>
+  <text x="600.0" y="130" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="600" letter-spacing="-1.6" fill="#e8eaed">Vamos construir algo incrível juntos?</text>
+  <text x="600.0" y="190" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="24" fill="#e8eaed">joao@tavares.dev.br</text>
+  <rect x="450.0" y="204" width="300" height="1" fill="#ffffff" fill-opacity=".14"/>
+  <rect class="under" x="450.0" y="204" width="300" height="1.5" fill="#5eead4"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="259" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>
